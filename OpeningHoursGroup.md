@@ -1,0 +1,1 @@
+All the undocumented things for my new undocumented class
